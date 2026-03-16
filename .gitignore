@@ -5,7 +5,6 @@ __pycache__/
 .Python
 env/
 venv/
-.env
 *.log
 
 # Models
@@ -17,7 +16,6 @@ docker-compose.override.yml
 *.pid
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -39,7 +37,6 @@ __pycache__/
 .Python
 
 # Environments
-.env
 venv/
 env/
 ENV/
@@ -51,7 +48,6 @@ ENV/
 *.onnx
 
 # IDE
-.vscode/
 .idea/
 
 # Local files
@@ -62,3 +58,9 @@ ENV/
 
 # Docker
 .DS_Store
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
